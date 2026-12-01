@@ -197,8 +197,8 @@ importers:
         specifier: ^2.3.7
         version: 2.3.7(supports-color@10.2.2)
       image-size:
-        specifier: ^2.0.4
-        version: 2.0.4
+        specifier: ^2.2.0
+        version: 2.2.0
       mdast-util-to-hast:
         specifier: ^13.2.1
         version: 13.2.1
@@ -2149,9 +2149,9 @@ packages:
   html-void-elements@3.0.0:
     resolution: {integrity: sha512-bEqo66MRXsUGxWHV5IP0PUiAWwoEjba4VCzg0LjFJBpchPaTfyfCKTG6bc5F8ucKec3q5y6qOdGyYTSBEvhCrg==}
 
-  image-size@2.0.4:
-    resolution: {integrity: sha512-QRUkFFsRV/6fuESxb9Vkq+a0LkSrgKXuc2NEqfikiXxxN/G3tjWt5EVUlMaImRBZRZK/jRBEbYvpPYZL8t08Zw==}
-    engines: {node: '>=18'}
+  image-size@2.2.0:
+    resolution: {integrity: sha512-93QTtmEv0UD26RTJfmxQvWzhlauWO1TizNPjCumqzlACXYmI7TlwRWWT2+M4at7kZwnj+WkMOW9XKI76eX0dWw==}
+    engines: {node: '>=22'}
     hasBin: true
 
   inline-style-parser@0.2.9:
@@ -4406,7 +4406,7 @@ snapshots:
 
   html-void-elements@3.0.0: {}
 
-  image-size@2.0.4: {}
+  image-size@2.2.0: {}
 
   inline-style-parser@0.2.9: {}
 
